@@ -1,0 +1,22 @@
+# Ignorer l'environnement virtuel
+venv/
+.env/
+env/
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dossiers temporaires
+*.log
+*.sqlite3
+
+# Dossier de configuration système
+.DS_Store
+.idea/
+.vscode/
+
+# Fichiers d'environnement
+*.env
